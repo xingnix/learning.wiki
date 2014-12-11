@@ -1,3 +1,8 @@
-Welcome to the learning wiki!
+#+TITLE: 教学资源
 
-`$E=mc^2$`
+* [[github.com/xingnix/learning][自动控制原理]]
+
+* [[github.com/xingnix/learning][自动控制原理课程设计]]
+
+* 
+
