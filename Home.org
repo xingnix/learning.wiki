@@ -1,6 +1,6 @@
 #+TITLE: 教学资源
 
-* [[github.com/xingnix/learning][自动控制原理]]
+* [[自动控制原理][自动控制原理]]
 
 * [[github.com/xingnix/learning][自动控制原理课程设计]]
 
