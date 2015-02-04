@@ -64,4 +64,4 @@
       - 鼓励将报告放于博客日志中，或放于个人主页空间或wiki空间。（在报告电子版中给出网址）
 
 *  参考
-  - [[课程设计日志][http://blog.sina.com.cn/s/blog_6868ebc10102vb1i.html]]
+  - [[http://blog.sina.com.cn/s/blog_6868ebc10102vb1i.html][课程设计日志]]
