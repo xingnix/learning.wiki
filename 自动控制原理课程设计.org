@@ -64,7 +64,9 @@
       - 鼓励将报告放于博客日志中，或放于个人主页空间或wiki空间。（在报告电子版中给出网址）
 
 *  参考
-  - [[http://blog.sina.com.cn/s/blog_6868ebc10102vb1i.html][课程设计工作记录]]
-  - [[http://blog.sina.com.cn/s/blog_ab2cce810102vb33.html][课程设计工作记录]]
-  - [[http://larus.pw][课程设计工作记录]]
-  - [[https://github.com/NpuFugue/ControlSystemDesign][课程设计工作记录]]
+  - [[http://blog.sina.com.cn/s/blog_6868ebc10102vb1i.html][课程设计工作记录示例]]
+  - [[http://blog.sina.com.cn/s/blog_ab2cce810102vb33.html][课程设计工作记录示例]]
+  - [[http://larus.pw][课程设计工作记录示例]]
+  - [[https://github.com/NpuFugue/ControlSystemDesign][课程设计工作记录示例]]
+  - [[http://vgag.blog.163.com/blog/static/2442860972015017103640551][课程设计工作记录示例]]
+  - [[http://hi.baidu.com/wenhuima/item/ed71442f62b5558b6f2cc35f][课程设计工作记录示例]]
