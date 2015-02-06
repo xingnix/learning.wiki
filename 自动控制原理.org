@@ -2,5 +2,5 @@
 鼓励大家参加各种科技活动，详见[[智能机器人自主控制技术研究]]。
 * 介绍
   更多内容见 [[http://controlexperiment.weebly.com/3325821160255112104621407297022014.html][旧版]]
-* 自动控制原理课件资料
+* 自动控制原理资料
   [[http://pan.baidu.com/s/1B6yb8#render-type=grid-view&path=%252Flearning%252Fcontroltheory%252Fslide][百度网盘]]
