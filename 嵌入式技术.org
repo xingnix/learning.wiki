@@ -2,3 +2,7 @@
 
 * 嵌入式技术课程资料
 更多内容参见 [[http://controlexperiment.weebly.com/23884208372433525216264152014.html][旧版]]
+
+* 试题
+[[http://controlexperiment2010.wikispaces.com/Paper8][2014-2015试题]]
+更多内容见[[http://controlexperiment.weebly.com/23884208372433525216264152014.html][旧版]]
