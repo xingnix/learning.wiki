@@ -11,3 +11,13 @@
   * [[https://github.com/xingnix/learning/blob/master/controltheory/beamer/6/article_controlengineering_6.pdf][第六章]]
   * [[https://github.com/xingnix/learning/blob/master/controltheory/beamer/7/article_controlengineering_7.pdf][第七章]]
   * [[https://github.com/xingnix/learning/blob/master/controltheory/beamer/8/article_controlengineering_8.pdf][第八章]]
+* 自动控制理论1考试
+  * 考试时间：2015.12.15 19:00-21:00
+  * 考试地点：待定。共四个考场：2231/2; 2131/2/3; 2134/2431/飞天班; 2331/2
+  * 成绩：平时成绩占30%，考试成绩占70%
+  * 考试题型：共五道计算题，每题20分。
+  * 题目设计：
+     * 主要考查基本原理、以及应用基本原理解决问题的能力。
+     * 每道题目解题时间为20分钟左右，思考的时间点15分钟，有了思路后把结果计算出来占用5分钟。
+  * 复习要点：多从基本原理出发思考问题，不要试图背诵现成的公式。
+  * 更多内容不定期更新中……
