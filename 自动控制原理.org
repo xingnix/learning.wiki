@@ -14,7 +14,7 @@
   * [[https://github.com/xingnix/learning/blob/master/controltheory/beamer/8/article_controlengineering_8.pdf][第八章]]
 
 * 自动控制理论II考试
-  * 考试时间：2015.12.30 10:00-12:00
+  [考试时间] 2015.12.30 10:00-12:00
   * 考试班级：2131/2,2431,2231/2,飞天班
   * 成绩组成：平时成绩占30%，考试成绩占70%
   * 考试题型：共五道计算题，每题20分。
