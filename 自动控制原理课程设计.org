@@ -1,7 +1,7 @@
 #+TITLE: 
 
 * 科技活动推荐
-鼓励大家参加各种科技活动，详见[[智能机器人自主控制技术研究]]。
+鼓励大家参加各种科技活动，详见[[智能机器人自主控制技术研究]]。[[https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Nao_le_robot_%C3%A0_F%C3%AAtons_Linux_2011.ogv/270px--Nao_le_robot_%C3%A0_F%C3%AAtons_Linux_2011.ogv.jpg]]
 
 * 课程设计介绍
     更多内容参见[[http://controlexperiment.weebly.com/332582116025511210462140729702358383124335774357452012.html][旧版]]
