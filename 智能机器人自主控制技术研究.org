@@ -39,7 +39,7 @@
   - [[https://docs.scipy.org/doc/numpy-dev/user/numpy-for-matlab-users.html][Numpy for Matlab users]]
   - [[https://sisu.ut.ee/imageprocessing/avaleht][Digital Image Processing]]
   - [[http://opencv-python-tutroals.readthedocs.org/en/latest/py_tutorials/py_tutorials.html][OpenCV-Python Tutorials]]
-  - [[][]]
+  - [[http://simplecv.org/][Computer Vision platform using Python]]
 * 本科科技实践活动（大学生创新训练计划等)指导情况
   -  三旋翼六自由度飞行器设计
      - 三个旋翼均可转动方向，实现多种飞行姿态转换
