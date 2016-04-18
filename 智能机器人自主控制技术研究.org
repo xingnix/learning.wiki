@@ -37,6 +37,7 @@
 * 参考资料
   - [[http://bastibe.de/2013-01-20-a-python-primer-for-matlab-users.html][A Python Primer for Matlab Users]]
   - [[https://docs.scipy.org/doc/numpy-dev/user/numpy-for-matlab-users.html][Numpy for Matlab users]]
+  - [[https://sisu.ut.ee/imageprocessing/avaleht][Digital Image Processing]]
 * 本科科技实践活动（大学生创新训练计划等)指导情况
   -  三旋翼六自由度飞行器设计
      - 三个旋翼均可转动方向，实现多种飞行姿态转换
