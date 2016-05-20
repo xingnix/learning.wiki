@@ -1,4 +1,4 @@
-* 机器学习的简单介绍可参考:
+关于机器学习可参考:
   * [[https://en.wikipedia.org/wiki/Machine_learning]]
   * [[http://www.guokr.com/group/262/]]
   
