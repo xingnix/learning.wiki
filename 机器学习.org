@@ -1,11 +1,14 @@
 关于机器学习可参考:
-  * [[https://en.wikipedia.org/wiki/Machine_learning]]
-  * [[http://www.guokr.com/group/262/]]
-  
+  * [[https://en.wikipedia.org/wiki/Machine_learning][Machine Learning（wikipedia）]]
+  * [[http://www.guokr.com/group/262/][机器学习（果壳）]]
+  * [[http://www.bing.com/knows/search?q=%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0&mkt=zh-cn&FORM=BKACAI][机器学习（必应）]]
+  * [[http://open.163.com/special/opencourse/machinelearning.html][机器学习（网易公开课）]]  
+  * [[https://book.douban.com/subject/1102235/][《机器学习》书评（豆瓣）]]
 以及在各搜索网站( [[https://www.google.com.hk][google]] ,[[bing.com][bing]],[[baidu.com][baidu]],[[youdao.com][youdao]],[[so.com][360]]等)中搜索关键词： /机器学习/ 或 /machine learning/
 * 选课指南
   
   如果你对以下内容之一有兴趣，欢迎选修此课程
+  * 机器学习理论与应用
   * 计算机、程序设计相关技术
   * 机器人、人工智能、自动化等应用技术
   * 数学、物理等基础理论
@@ -29,3 +32,5 @@
     课程结束后提交一篇与课程内容相关的研究报告（论文）。
 
   在课程学习中需结合自身兴趣、能力与特长选择课外作业与研究报告（论文）内容。
+
+
