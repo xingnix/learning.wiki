@@ -2,7 +2,7 @@
   * [[https://en.wikipedia.org/wiki/Machine_learning]]
   * [[http://www.guokr.com/group/262/]]
   
-以及在各搜索网站( [[https://www.google.com.hk][google]] ,[[bing.com][bing]],[[baidu.com][baidu]],[[youdao.com][youdao]],[[so.com][360]]等)中搜索关键词：=机器学习= 或 =machine learning=
+以及在各搜索网站( [[https://www.google.com.hk][google]] ,[[bing.com][bing]],[[baidu.com][baidu]],[[youdao.com][youdao]],[[so.com][360]]等)中搜索关键词：= 机器学习 = 或 =machine learning=
 * 选课指南
   
   如果你对以下内容之一有兴趣，欢迎选修此课程
