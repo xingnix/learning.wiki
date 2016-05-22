@@ -10,6 +10,8 @@
   * ......
 
 * 机器学习是什么？
+
+参考：
   * [[https://en.wikipedia.org/wiki/Machine_learning][Machine Learning（wikipedia）]]
   * [[http://www.guokr.com/group/262/][机器学习（果壳）]]
   * [[http://www.bing.com/knows/search?q=%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0&mkt=zh-cn&FORM=BKACAI][机器学习（必应）]]
