@@ -18,7 +18,7 @@
 以及在各搜索网站( [[https://www.google.com.hk][google]] ,[[bing.com][bing]],[[baidu.com][baidu]],[[youdao.com][youdao]],[[so.com][360]]等)中搜索关键词： /机器学习/ 或 /machine learning/
 
 
-* 建议学习方法
+* 学习方法
 
   重点学习自己感兴趣的知识，发挥自身特长应用所学知识解决实际问题。例如：
   * 对程序设计感兴趣的同学可将学习的重点放在编程实现所学方法上
