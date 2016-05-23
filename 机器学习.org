@@ -9,9 +9,8 @@
   * 其它与课程相关的技术（仿真、动画制作，图像、视频、语音处理等各种技术）
   * ......
 
-* 机器学习是什么？
 
-参考：
+ 机器学习是什么？
   * [[https://en.wikipedia.org/wiki/Machine_learning][Machine Learning（wikipedia）]]
   * [[http://www.guokr.com/group/262/][机器学习（果壳）]]
   * [[http://www.bing.com/knows/search?q=%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0&mkt=zh-cn&FORM=BKACAI][机器学习（必应）]]
