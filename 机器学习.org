@@ -37,6 +37,8 @@
 
   总之，结合自己的兴趣、能力与特长，任何人都能学好这门课。
 
+* 课件
+   [[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/1/machinelearning_1.pdf][第一章课件]]
 * 有疑问？
   
   联系方式：
