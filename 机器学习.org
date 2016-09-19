@@ -42,8 +42,8 @@
    * [[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/1/gradient.pdf][关于梯度]]
    * [[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/2/machinelearning2.pdf][第二章课件]]
    * [[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/3/machinelearning3.pdf][第三章课件]]
-   * [[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/4/machinelearning4.pdf][第三章课件]]
-   * [[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/4/backpropogation.pdf][第三章课件]]
+   * [[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/4/machinelearning4.pdf][第四章课件]]
+   * [[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/4/backpropogation.pdf][关于误差反传]]
    * [[https://pan.baidu.com/s/1B6yb8][百度网盘资料]]
 
 * 有疑问？
