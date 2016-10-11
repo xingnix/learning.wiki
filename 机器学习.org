@@ -47,8 +47,8 @@
    * [[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/5/machinelearning5.pdf][第五章课件，评估假设]]
      （[[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/5/warner_simmons.pdf][随机化问答]]）
    * [[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/6/machinelearning6.pdf][第六章课件，贝叶斯学习]]
-   * [[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/7/machinelearning7.pdf][第六章课件，计算学习理论]]
      （[[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/6/montyhall.pdf][MontyHall问题]]）
+   * [[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/7/machinelearning7.pdf][第七章课件，计算学习理论]]
    * [[https://pan.baidu.com/s/1B6yb8][百度网盘资料]]
 
 * 有疑问？
