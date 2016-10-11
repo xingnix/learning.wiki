@@ -39,7 +39,7 @@
 
 * 资料
    * [[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/1/machinelearning_1.pdf][第一章课件,引言]]
-     [[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/1/gradient.pdf][关于梯度]]
+     （[[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/1/gradient.pdf][关于梯度]]）
    * [[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/2/machinelearning2.pdf][第二章课件，概念学习]]
    * [[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/3/machinelearning3.pdf][第三章课件，决策树学习]]
    * [[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/4/machinelearning4.pdf][第四章课件，人工神经网络]]
