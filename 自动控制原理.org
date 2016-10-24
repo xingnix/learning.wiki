@@ -13,7 +13,7 @@
   * [[https://github.com/xingnix/learning/blob/master/controltheory/beamer/7/article_controlengineering_7.pdf][第七章]]
   * [[https://github.com/xingnix/learning/blob/master/controltheory/beamer/8/article_controlengineering_8.pdf][第八章]]
 
-* 自动控制理论II考试
+* 2015自动控制理论II考试相关内容
   * 考试时间 :: 2015.12.30 10:00-12:00
   * 考试地点 :: 
       * xb105：2131/2,2431
