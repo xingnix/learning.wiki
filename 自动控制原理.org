@@ -1,5 +1,11 @@
+
+* 选修课推荐
+  * [[机器学习]]
+
 * 科技活动推荐
-鼓励大家参加各种科技活动，详见[[智能机器人自主控制技术研究]]。[[https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Nao_le_robot_%C3%A0_F%C3%AAtons_Linux_2011.ogv/270px--Nao_le_robot_%C3%A0_F%C3%AAtons_Linux_2011.ogv.jpg]]
+  * [[智能机器人自主控制技术研究]]
+
+   [[https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Nao_le_robot_%C3%A0_F%C3%AAtons_Linux_2011.ogv/270px--Nao_le_robot_%C3%A0_F%C3%AAtons_Linux_2011.ogv.jpg]]
 
 * 自动控制原理资料
   更多内容见 [[http://controlexperiment.weebly.com/3325821160255112104621407297022014.html][旧版]]与  [[http://pan.baidu.com/s/1B6yb8#path=%252Flearning][百度网盘]]
