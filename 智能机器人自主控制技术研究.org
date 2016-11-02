@@ -1,8 +1,7 @@
 #+TITLE: 智能机器人自主控制技术研究
 
-更多内容可发邮件或短信咨询。
-
-2016毕业设计演示在[[https://pan.baidu.com/s/1B6yb8#path=%252Flearning][百度网盘]]->learning->机器学习->机器人演示
+* 更多内容可发邮件或短信咨询。
+* 2016毕业设计演示:[[https://pan.baidu.com/s/1B6yb8#path=%252Flearning][百度网盘]]-->learning-->机器学习-->机器人演示
 
 * 主要内容
   - 指导本科科技实践活动
