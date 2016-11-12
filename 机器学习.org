@@ -43,6 +43,14 @@
 
   总之，结合自己的兴趣、能力与特长，任何人都能学好这门课。
 
+* 课程考核
+   * 要求
+     * 2016年12月31日前提交两份报告，一份为电子版，一份为打印版。
+          *  电子版报告无格式要求，无写作格要求（可以口语化），尽量全面介绍自己所做的工作。
+          *  打印版报告尽量写成论文形式并控制页数（最好在5-10页），避免口语化，具体模板稍后给出。
+     * 之前在课堂做过报告的同学将自己的报告整理一下电子版，年底一起提交。
+
+
 * 资料
    * [[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/1/machinelearning_1.pdf][第一章课件，引言]]
      （[[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/1/gradient.pdf][关于梯度]]）
@@ -59,12 +67,6 @@
    * [[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/8/machinelearning8.pdf][第八章课件，基于实例的学习]]
    * [[https://pan.baidu.com/s/1B6yb8][百度网盘资料]]
 
-* 课程考核
-   * 要求
-     * 2016年12月31日前提交两份报告，一份为电子版，一份为打印版。
-          *  电子版报告无格式要求，无写作格要求（可以口语化），尽量全面介绍自己所做的工作。
-          *  打印版报告尽量写成论文形式并控制页数（最好在5-10页），避免口语化，具体模板稍后给出。
-     * 之前在课堂做过报告的同学将自己的报告整理一下电子版，年底一起提交。
 
 * 有疑问？
   * 联系方式：
