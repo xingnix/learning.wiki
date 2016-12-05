@@ -71,6 +71,7 @@
 
 * 2015自动控制理论II考试相关内容
   * 考试时间 :: 2015.12.30 10:00-12:00
+  * 试题与答案：  * [[https://github.com/xingnix/learning/blob/master/controltheory/testpaper/2015-2016/a2/testpaperA16k.pdf][试题]][[https://github.com/xingnix/learning/blob/master/controltheory/testpaper/2015-2016/b2/testpaperB16k.pdf][参考答案]]
   * 考试地点 :: 
       * xb105：2131/2,2431
       * xb104：2231/2,飞天班
@@ -91,6 +92,7 @@
      * xb104: 2131/2/3
      * xb105: 2134/2431/飞天班   
      * xb202: 2331/2  
+  * 试题与答案：  * [[https://github.com/xingnix/learning/blob/master/controltheory/testpaper/2015-2016/a/testpaperA16k.pdf][试题]][[https://github.com/xingnix/learning/blob/master/controltheory/testpaper/2015-2016/b/testpaperB16k.pdf][参考答案]]
   * 成绩：平时成绩占30%，考试成绩占70%
   * 考试题型：共五道计算题，每题20分。
   * 题目设计：
