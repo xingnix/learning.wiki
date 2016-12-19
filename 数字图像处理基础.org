@@ -34,8 +34,8 @@
   * [[https://en.wikipedia.org/wiki/Image_processing][Image Processing（wikipedia）]]
   * [[https://en.wikipedia.org/wiki/Digital_image_processing][Digital Image Processing（wikipedia）]]
   * [[http://opencv.org/][OpenCV]]
-  * [[http://www.bing.com/knows/search?q=%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0&mkt=zh-cn&FORM=BKACAI][机器学习（必应）]]
-  * [[http://open.163.com/special/opencourse/machinelearning.html][机器学习（网易公开课）]]  
+  * [[http://www.bing.com/knows/search?q=%e6%95%b0%e5%ad%97%e5%9b%be%e5%83%8f%e5%a4%84%e7%90%86&mkt=zh-cn&FORM=BKACAI][数字图像处理（必应）]]
+  * [[http://open.163.com/movie/2015/4/Q/R/MAL6BDF3J_MANH70EQR.html][数字图像处理中的线性代数（网易公开课）]]  
   * [[https://book.douban.com/subject/2349114/][《Digital Image Processing》书评（豆瓣）]]
   * [[https://book.douban.com/subject/6434627/][《数字图像处理》书评（豆瓣）]]（教材）
 
