@@ -89,3 +89,6 @@
    * [[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/8/machinelearning8.pdf][第八章课件，基于实例的学习]]
    * [[https://pan.baidu.com/s/1B6yb8][百度网盘资料]]
 
+*  课程报告示例
+   * [[https://www.zybuluo.com/elsa907/note/537475][基于内容推荐的算法实现以及拓展应用的实现]]
+
