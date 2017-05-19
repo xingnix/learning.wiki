@@ -1,13 +1,8 @@
+*  下学期选修课推荐：
 
-* 有疑问？
-  * 本课程由我和王老师主讲，有问题可先和我联系。
-  * 联系方式：
- 
-     航天学院1号楼204室([[http://f.amap.com/3z9pd_01327TI][地图]])
+    * [[机器学习]]
 
-     [[http://xing.wikispaces.com/file/view/Untitled.png/583654987/Untitled.png]]
-
-     欢迎电子邮件与短信联系
+    请点击[[机器学习][课程链接]]，了解课程内容
 
 * 课程简介
   
@@ -65,4 +60,14 @@
    * [[https://github.com/xingnix/learning/blob/master/imageprocessing/beamer/5/imageprocessing_5.pdf][第五章课件，图像恢复]]
    * [[https://github.com/xingnix/learning/blob/master/imageprocessing/beamer/6/imageprocessing_6.pdf][第六章课件，彩色图像处理]]
 
+
+* 有疑问？
+  * 本课程由我和王老师主讲，有问题可先和我联系。
+  * 联系方式：
+ 
+     航天学院1号楼204室([[http://f.amap.com/3z9pd_01327TI][地图]])
+
+     [[http://xing.wikispaces.com/file/view/Untitled.png/583654987/Untitled.png]]
+
+     欢迎电子邮件与短信联系
 
