@@ -62,7 +62,7 @@
 * 课件
    * [[https://github.com/xingnix/learning/blob/master/imageprocessing/beamer/1/imageprocessing_1.pdf][第一章课件，绪论]]
    * [[https://github.com/xingnix/learning/blob/master/imageprocessing/beamer/4/imageprocessing_4.pdf][第四章课件，频域滤波]]
-   * [[https://github.com/xingnix/learning/blob/master/imageprocessing/beamer/5/imageprocessing_5.pdf][第五章课件，图像复原]]
+   * [[https://github.com/xingnix/learning/blob/master/imageprocessing/beamer/5/imageprocessing_5.pdf][第五章课件，图像恢复]]
    * [[https://github.com/xingnix/learning/blob/master/imageprocessing/beamer/6/imageprocessing_6.pdf][第六章课件，彩色图像处理]]
 
 
