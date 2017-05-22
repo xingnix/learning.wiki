@@ -61,9 +61,8 @@
    * [[https://github.com/xingnix/learning/blob/master/imageprocessing/beamer/6/imageprocessing_6.pdf][第六章课件，彩色图像处理]]
 
 
-* 有疑问？
-  * 本课程由我和王老师主讲，有问题可先和我联系。
-  * 联系方式：
+
+* 联系方式：
  
      航天学院1号楼204室([[http://f.amap.com/3z9pd_01327TI][地图]])
 
