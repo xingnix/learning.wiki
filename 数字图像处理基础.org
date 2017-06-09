@@ -59,6 +59,8 @@
    * [[https://github.com/xingnix/learning/blob/master/imageprocessing/beamer/4/imageprocessing_4.pdf][第四章课件，频域滤波]]
    * [[https://github.com/xingnix/learning/blob/master/imageprocessing/beamer/5/imageprocessing_5.pdf][第五章课件，图像恢复]]
    * [[https://github.com/xingnix/learning/blob/master/imageprocessing/beamer/6/imageprocessing_6.pdf][第六章课件，彩色图像处理]]
+   * [[https://github.com/xingnix/learning/blob/master/imageprocessing/beamer/10/imageprocessing_10.pdf][第六章课件，图像分割]]
+   * [[https://github.com/xingnix/learning/blob/master/imageprocessing/beamer/11/imageprocessing_11.pdf][第六章课件，表达与描述]]
 
 
 * 课程考核(2017)
