@@ -8,7 +8,7 @@
 
     请点击[[数字图像处理基础][课程链接]]，了解课程内容
 
-* 科技活动推荐
+* 毕业设计与科技活动推荐
   * [[智能机器人自主控制技术研究]]
 
    [[https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Nao_le_robot_%C3%A0_F%C3%AAtons_Linux_2011.ogv/270px--Nao_le_robot_%C3%A0_F%C3%AAtons_Linux_2011.ogv.jpg]]
@@ -20,7 +20,6 @@
   * [[https://github.com/xingnix/learning/blob/master/controltheory/beamer/2/article_controengineering_2.pdf][第二章]]
   * [[https://github.com/xingnix/learning/blob/master/controltheory/beamer/3/article_controlengineering_3.pdf][第三章]]
   * [[https://github.com/xingnix/learning/blob/master/controltheory/beamer/4/article_controlengineering_4.pdf][第四章]],[[https://github.com/xingnix/learning/blob/master/controltheory/beamer/evans/history/x_evans.article.pdf][第四章补充1]],[[https://github.com/xingnix/learning/blob/master/controltheory/beamer/evans/rules/rules.article.pdf][第四章补充2]], [[https://github.com/xingnix/learning/blob/master/controltheory/beamer/evans/special/special.article.pdf][第四章补充3]]
-
 
 根轨迹歌曲（[[http://changba.com/s/nmGH-9wbEaj6jEsSZgL3Vg?code=Gt1bjDM0qnHwFWcBjHFTGgOjW05pFzrpqVDZdBfh6WQaGdDZTVpbwo_vzEwYigp_q4GjtXFGPZoMI1Mpr3z20aaPYintpIRadUx-2St3QW0&from=singlemessage&isappinstalled=1#wechat_music_url=7B22736F6E675F5761704C69766555524C223A22687474703A5C2F5C2F6368616E6762612E636F6D5C2F735C2F6E6D47482D39776245616A366A4573535A674C3356673F636F64653D477431626A444D30716E4877465763426A48465447674F6A57303570467A72707156445A64426668365751614764445A54567062776F5F767A4577596967705F7134476A74584647505A6F4D49314D7072337A323061615059696E74704952616455782D32537433515730222C22736F6E675F5769666955524C223A22687474703A5C2F5C2F71696E697575776D70332E6368616E6762612E636F6D5C2F3632333831313530332E6D7033227D][试听链接]]  ）
 
@@ -74,9 +73,14 @@
   * [[https://github.com/xingnix/learning/blob/master/controltheory/beamer/8/article_controlengineering_8.pdf][第八章]]
 
 
+* 2016自动控制理论II试题(答案也在相同目录，请了解github使用方法以便获取答案)：  
+     *  [[https://github.com/xingnix/learning/blob/master/controltheory/testpaper/2016-2017/a/testpaperA16k.pdf][试题A]]
+     *  [[https://github.com/xingnix/learning/blob/master/controltheory/testpaper/2016-2017/b/testpaperB16k.pdf][试题B]]
+
+
 * 历史资料：2015自动控制理论II考试相关内容
   * 考试时间 :: 2015.12.30 10:00-12:00
-  * 试题与答案：  
+  * 试题(答案也在相同目录，请了解github使用方法以便获取答案)：  
      *  [[https://github.com/xingnix/learning/blob/master/controltheory/testpaper/2015-2016/a2/testpaperA16k.pdf][试题A]]
      *  [[https://github.com/xingnix/learning/blob/master/controltheory/testpaper/2015-2016/b2/testpaperB16k.pdf][试题B]]
   * 考试地点 :: 
@@ -99,7 +103,7 @@
      * xb104: 2131/2/3
      * xb105: 2134/2431/飞天班   
      * xb202: 2331/2  
-  * 试题与答案：  
+  * 试题(答案也在相同目录，请了解github使用方法以便获取答案)：  
      * [[https://github.com/xingnix/learning/blob/master/controltheory/testpaper/2015-2016/a/testpaperA16k.pdf][试题A]]
      * [[https://github.com/xingnix/learning/blob/master/controltheory/testpaper/2015-2016/b/testpaperB16k.pdf][试题B]]
   * 成绩：平时成绩占30%，考试成绩占70%
