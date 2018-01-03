@@ -91,6 +91,7 @@
       - 鼓励将电子版报告放于博客日志、个人主页、wiki、[[https://zybuluo.com/mdeditor][作业部落]]等网络空间。（在报告电子版中给出网址）
 
 *  参考
+  - [[https://github.com/Occup/-xingnix][课程设计示例]]
   - [[https://www.zybuluo.com/elsa907/note/621654][基于BP神经网络的一阶倒立摆PID控制]]
   - [[http://blog.sina.com.cn/s/blog_6868ebc10102vb1i.html][课程设计工作记录示例]]
   - [[http://blog.sina.com.cn/s/blog_ab2cce810102vb33.html][课程设计工作记录示例]]
