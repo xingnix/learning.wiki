@@ -57,7 +57,7 @@
    * [[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/7/machinelearning7.pdf][第七章课件，计算学习理论]]
     (补充：[[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/7/vc_sin.pdf][sine function VC dimension]])
    * [[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/8/machinelearning8.pdf][第八章课件，基于实例的学习]]
-   * [[https://pan.baidu.com/s/1B6yb8][百度网盘资料]]
+   * [[https://pan.baidu.com/s/1FYnQuNk542RlQt7ZG_gkuw][百度网盘资料]]
 
 *  课程报告示例
    * [[https://www.zybuluo.com/elsa907/note/537475][基于内容推荐的算法实现以及拓展应用的实现]]
