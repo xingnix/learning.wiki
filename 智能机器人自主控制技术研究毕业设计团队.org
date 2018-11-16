@@ -1,7 +1,7 @@
 #+TITLE: 
   - 欢迎各学院同学加入智能机器人毕业设计团队
   - 毕业设计内容主要有：机器学习、图像处理、模式识别、机器人设计制作等，更多内容可发邮件或短信咨询。
-  - 2016毕业设计演示:[[https://pan.baidu.com/s/1B6yb8#path=%252Flearning][百度网盘]]-->learning-->机器学习-->机器人演示
+  - 2016毕业设计演示:[[https://pan.baidu.com/s/1FYnQuNk542RlQt7ZG_gkuw#list/path=%2F][百度网盘]]-->learning-->机器学习-->机器人演示
 
 * 主要内容
   - 指导本科科技实践活动
