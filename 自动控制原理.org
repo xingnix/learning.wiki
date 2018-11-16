@@ -14,7 +14,7 @@
    [[https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Nao_le_robot_%C3%A0_F%C3%AAtons_Linux_2011.ogv/270px--Nao_le_robot_%C3%A0_F%C3%AAtons_Linux_2011.ogv.jpg]]
 
 * 自动控制原理资料
-  更多内容见 [[http://controlexperiment.weebly.com/3325821160255112104621407297022014.html][旧版]]与  [[http://pan.baidu.com/s/1B6yb8#path=%252Flearning][百度网盘]]
+  更多内容见 [[http://controlexperiment.weebly.com/3325821160255112104621407297022014.html][旧版]]与 [[机器学习]]课程页面中的百度网盘链接。
 
   * [[https://github.com/xingnix/learning/blob/master/controltheory/beamer/1/article_controlengineering_1.pdf][第一章]]
   * [[https://github.com/xingnix/learning/blob/master/controltheory/beamer/2/article_controengineering_2.pdf][第二章]]
