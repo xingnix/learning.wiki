@@ -51,12 +51,14 @@
    * [[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/4/machinelearning4.pdf][第四章课件，人工神经网络]]
      （补充：[[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/4/backpropogation.pdf][误差反传分析]]，[[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/4/backprop.pdf][BP notes]]）
    * [[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/5/machinelearning5.pdf][第五章课件，评估假设]]
-     （补充：[[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/5/warner_simmons.pdf][随机化问答]]）
+     （补充：[[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/5/warner_simmons.pdf][随机化问答]],[[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/5/bias-variance_tradeoff.pdf][偏差方差权衡]]）
    * [[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/6/machinelearning6.pdf][第六章课件，贝叶斯学习]]
      （补充：[[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/6/montyhall.pdf][MontyHall问题]]）
    * [[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/7/machinelearning7.pdf][第七章课件，计算学习理论]]
     (补充：[[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/7/vc_sin.pdf][sine function VC dimension]])
    * [[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/8/machinelearning8.pdf][第八章课件，基于实例的学习]]
+   * [[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/9/machinelearning9.pdf][第九章课件，遗传算法]]
+   * [[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/13/machinelearning13.pdf][第十三章课件，增强学习]]
    * [[https://pan.baidu.com/s/1FYnQuNk542RlQt7ZG_gkuw][百度网盘资料]]
 
 *  课程报告示例
