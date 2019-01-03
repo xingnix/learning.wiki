@@ -59,7 +59,7 @@
    * [[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/8/machinelearning8.pdf][第八章课件，基于实例的学习]]
    * [[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/9/machinelearning9.pdf][第九章课件，遗传算法]]
    * [[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/13/machinelearning13.pdf][第十三章课件，增强学习]]
-   * [[https://pan.baidu.com/s/1FYnQuNk542RlQt7ZG_gkuw][百度网盘资料]]
+   * [[hhttps://pan.baidu.com/s/1To0nmmypYt9l95ulkzOCVA][百度网盘资料]]
 
 *  课程报告示例
    * [[https://www.zybuluo.com/elsa907/note/537475][基于内容推荐的算法实现以及拓展应用的实现]]
@@ -70,7 +70,7 @@
      * 2019年1月11日前提交两份报告，一份为工作报告，一份为课程论文。鼓励提交相关资料（如：程序代码等）。
           *  工作报告只需提交电子版，没有格式、写作风格等要求（可以口语化），全面介绍自己所做的工作， *尽量做到：无需作者在场，即可让读者完全掌握作者的工作内容。*
           *  课程论文需要提交电子版与打印版，报告尽量写成论文形式并控制页数（打印版最好在5-8页左右，电子版无限制），避免口语化，封面模板:
-          *  [[https://pan.baidu.com/s/1FYnQuNk542RlQt7ZG_gkuw][百度网盘]]资料->learning->机器学习->报告模板。
+          *  [[https://pan.baidu.com/s/1To0nmmypYt9l95ulkzOCVA][百度网盘]]资料->learning->机器学习->报告模板。
             （以pdf文件为准，请根据自己的情况修改doc或odt文件以和pdf文件的效果一致）
      * 之前在课堂做过报告的同学将自己的报告整理一下电子版，年底一起提交。
 
