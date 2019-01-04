@@ -85,7 +85,7 @@
       - 期末根据时间安排（非正式）答辩，提交演示文档（PPT等）与讲稿电子版。
   3. 报告要求（暂定）
       - 打印版与电子版2019年1月15日前交班长或课代表。
-      - 电子版无写作格式要求，将相关理论以及自已的工作过程叙述清楚,越详细越好。文档采用markdown格式， *公式不得使用图片代替*  ，提交原始文件与pdf文件。
+      - 电子版无写作格式要求，将相关理论以及自已的工作过程叙述清楚,越详细越好。文档采用markdown格式， *公式不得使用图片代替*  ，提交原始文件。关于markdown相关资料可参考底部链接。
       - 打印版要求:中文，A4纸型，左侧装订，包括封面总页数不得超过5页（请认真挑选电子版中的主要内容制作）；不得随意添加装饰;
       - 哪些是自己完成的、哪些是参考了别的文献要标注清楚。
       - 鼓励将电子版报告放于博客日志、个人主页、wiki、[[https://zybuluo.com/mdeditor][作业部落]]等网络空间。
@@ -98,3 +98,6 @@
   - [[https://github.com/NpuFugue/ControlSystemDesign][课程设计工作记录示例]]
   - [[http://vgag.blog.163.com/blog/static/2442860972015017103640551][课程设计工作记录示例]]
   - [[http://hi.baidu.com/wenhuima/item/ed71442f62b5558b6f2cc35f][课程设计工作记录示例]]
+  - [[https://www.typora.io/][markdown编辑器：typro]]
+  - [[https://zybuluo.com/mdeditor][markdown编辑器以及网络空间：作业部落]]
+  - [[http://www.pandoc.org/][多种文档格式转换软件：pandoc]]
