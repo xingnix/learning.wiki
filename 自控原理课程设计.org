@@ -101,3 +101,5 @@
   - [[https://www.typora.io/][markdown编辑器：typro]]
   - [[https://zybuluo.com/mdeditor][markdown编辑器以及网络空间：作业部落]]
   - [[http://www.pandoc.org/][多种文档格式转换软件：pandoc]]
+  - [[https://mirrors.tuna.tsinghua.edu.cn/][清华开源软件镜像]]
+  - [[http://debian.ustc.edu.cn/][中科大开源软件镜像]]
