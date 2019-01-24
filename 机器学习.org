@@ -64,6 +64,8 @@
 *  同学作品展示
    * [[https://www.zybuluo.com/elsa907/note/537475][基于内容推荐的算法实现以及拓展应用的实现]]
    * [[https://github.com/Freebreeze/face_recognition][人脸识别和性别检测]]
+   * [[https://www.zybuluo.com/Jnxixixi/note/1379714][Monty Hall问题的理论解释及验证]]
+   * [[https://www.zybuluo.com/Jnxixixi/note/1375735][LMS算法原理及实现]]
 
 
 * 课程考核(暂定)
