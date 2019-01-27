@@ -67,6 +67,7 @@
    * [[https://www.zybuluo.com/Jnxixixi/note/1379714][Monty Hall问题的理论解释及验证]]
    * [[https://www.zybuluo.com/Jnxixixi/note/1375735][LMS算法原理及实现]]
    * [[https://www.zybuluo.com/CelesteGG/note/1382297][卷积神经网络实现图像风格迁移]]
+   * [[https://www.zybuluo.com/Aurora-xi/note/1380149][利用KNN算法识别并计算手写算式]]
 
 
 * 课程考核(暂定)
