@@ -103,4 +103,4 @@
   - [[http://www.pandoc.org/][多种文档格式转换软件：pandoc]]
   - [[https://mirrors.tuna.tsinghua.edu.cn/][清华开源软件镜像]]
   - [[http://debian.ustc.edu.cn/][中科大开源软件镜像]]
-  - [[https://github.com/STARK1117/Standcar/blob/master/%E5%B9%B3%E8%A1%A1%E8%BD%A6(%E8%B1%AA%E5%8D%8E%E7%89%88).md][树莓派2轮平衡车]]
+  - [[https://github.com/STARK1117/Standcar][树莓派2轮平衡车]]
