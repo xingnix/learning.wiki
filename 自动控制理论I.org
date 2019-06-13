@@ -19,7 +19,7 @@
 #  * 根据历史记录预计课程成绩在0-87之间。
 * 联系方式
   联系方式见[[机器学习][机器学习]]页面。
-#* 课外任务
+# * 课外任务
 #   - 整理Markdown文档，将相关资料整理成Markdown格式。
 #   - 制作交互式课件（Jupyter notebook Rise）
 #   - 制作网络课件（[[https://github.com/hakimel/reveal.js][Reveal.js]],[[https://github.com/impress/impress.js][Impress.js]]等）
