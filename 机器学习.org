@@ -26,11 +26,11 @@
 
    或在搜索网站( [[https://www.google.com.hk][google]] ,[[bing.com][bing]],[[baidu.com][baidu]],[[youdao.com][youdao]],[[so.com][360]]等)中搜索关键词： 
 
-   机器学习 
+   /机器学习/
    
    或 
    
-   machine learning
+   /machine learning/
 
 * 学习方法
 
