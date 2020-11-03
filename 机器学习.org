@@ -22,7 +22,9 @@
 #  * [[http://www.guokr.com/group/262/][机器学习（果壳）]]
 #  * [[http://www.bing.com/knows/search?q=%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0&mkt=zh-cn&FORM=BKACAI][机器学习（必应）]]
 #  * [[http://open.163.com/special/opencourse/machinelearning.html][机器学习（网易公开课）]]  
-  * [[https://book.douban.com/subject/1102235/][《机器学习》书评（豆瓣）]]
+  * [[https://book.douban.com/subject/1102235/][《机器学习》（Tom M. Mitchell）书评（豆瓣）]]
+  * [[https://book.douban.com/subject/26363531/][《图解机器学习》书评（豆瓣）]]
+  * [[https://book.douban.com/subject/26708119/][《机器学习》（周志华）书评（豆瓣）]]
 
    或在搜索网站( [[https://www.google.com.hk][google]] ,[[bing.com][bing]],[[baidu.com][baidu]],[[youdao.com][youdao]],[[so.com][360]]等)中搜索关键词： 
 
