@@ -62,7 +62,6 @@
    * [[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/9/machinelearning9.pdf][第九章课件，遗传算法]]
    * [[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/13/machinelearning13.pdf][第十三章课件，增强学习]]
 #   * [[https://pan.baidu.com/s/1To0nmmypYt9l95ulkzOCVA][百度网盘资料]]
-   * [[https://pan.baidu.com/s/175OncygCYe062EcmnxQzdw ][百度网盘资料，提取码:uv7p ]]
 
 *  同学作品展示
    * [[https://www.zybuluo.com/elsa907/note/537475][基于内容推荐的算法实现以及拓展应用的实现]]
@@ -85,7 +84,7 @@
 
 
 打印版封面:
-   * 封面模板见:[[https://pan.baidu.com/s/175OncygCYe062EcmnxQzdw ][百度网盘资料，提取码:uv7p ]]。按照报告模板制作封面。
+   * 封面模板见:[[https://pan.baidu.com/s/1NpDuZqNU4m2dH8DMk3btAA][百度网盘资料, 提取码: 3qsc]]。按照报告模板制作封面。
                    （以pdf文件为准，请根据自己的情况修改doc或odt文件以和pdf文件的效果一致）
 
 * 有疑问？
