@@ -22,7 +22,7 @@
 
 * 计算视觉与模式识别介绍
    * 可参考[[数字图像处理基础]]与[[机器学习]]课程页面。
-   * 或在搜索网站( [[https://www.google.com.hk][google]] ,[[bing.com][bing]],[[baidu.com][baidu]],[[youdao.com][youdao]],[[so.com][360]]等)中搜索关键词： 
+   * 或在搜索网站( [[https://www.google.com.hk][google]] ,[[bing.com][bing]],[[baidu.com][baidu]],[[so.com][360]] 等)中搜索关键词： 
 
    /计算视觉/ 、/计算机视觉/、/机器视觉/、/模式识别/、/机器学习/  以及 /computational vision/, /computer vision/, /machine vision/, /pattern recognition/, /machine learning/
 
@@ -40,8 +40,26 @@
 
 
 * 资料
+   * 简介 [[https://github.com/xingnix/learning/blob/master/cvpr/texmacs/intro/intro.tm][TeXmacs]],[[https://github.com/xingnix/learning/blob/master/cvpr/texmacs/intro/intro.pdf][pdf]]
+   * 摄像机模型 [[https://github.com/xingnix/learning/blob/master/cvpr/texmacs/camera/camera.tm][TeXmacs]],[[https://github.com/xingnix/learning/blob/master/cvpr/texmacs/camera/camera.pdf][pdf]]
+   * 摄像机标定 [[https://github.com/xingnix/learning/blob/master/cvpr/texmacs/calibration/calibration.tm][TeXmacs]],[[https://github.com/xingnix/learning/blob/master/cvpr/texmacs/calibration/calibration.pdf][pdf]]
+   * 辐射度量学 [[https://github.com/xingnix/learning/blob/master/cvpr/texmacs/radiometry/radiometry.tm][TeXmacs]],[[https://github.com/xingnix/learning/blob/master/cvpr/texmacs/radiometry/radiometry.pdf][pdf]]
+   * 颜色 [[https://github.com/xingnix/learning/blob/master/cvpr/texmacs/color/color.tm][TeXmacs]],[[https://github.com/xingnix/learning/blob/master/cvpr/texmacs/color/color.pdf][pdf]]
+   * 光照与阴影 [[https://github.com/xingnix/learning/blob/master/cvpr/texmacs/shadow/shadow.tm][TeXmacs]],[[https://github.com/xingnix/learning/blob/master/cvpr/texmacs/shadow/shadow.pdf][pdf]]
+   * 线性滤波 [[https://github.com/xingnix/learning/blob/master/cvpr/texmacs/linear_filter/linear_filter.tm][TeXmacs]],[[https://github.com/xingnix/learning/blob/master/cvpr/texmacs/linear_filter/linear_filter.pdf][pdf]]
+   * [[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/4/machinelearning4.pdf][人工神经网络]]
+     （补充：[[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/4/backpropogation.pdf][误差反传分析]]，[[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/4/backprop.pdf][BP notes]]）
+   * [[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/6/machinelearning6.pdf][贝叶斯学习]]
    * 可参考[[数字图像处理基础]]与[[机器学习]]课程页面。
 
+* 演示程序(Python)
+   * [[https://github.com/xingnix/learning/blob/master/imageprocessing/python/4/frequency.py][频域滤波]]
+   * [[https://github.com/xingnix/learning/blob/master/imageprocessing/python/5/restore.py][图像恢复]]
+   * [[https://github.com/xingnix/learning/blob/master/imageprocessing/python/6/colorimage.py][彩色图像处理]]
+   * [[https://github.com/xingnix/learning/blob/master/imageprocessing/python/10/segment.py][图像分割]]
+   * [[https://github.com/xingnix/learning/blob/master/imageprocessing/python/11/feature.py][表达与描述]]
+
+   
 * 课程考核(暂定)
    * 要求
    * 学期结束前提交课程论文,以及附加材料（对论文的详细解释，研究记录，工作过程的详细报告，以及其它相关材料，如：程序代码等）。  
