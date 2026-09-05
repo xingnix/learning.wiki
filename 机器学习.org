@@ -68,7 +68,7 @@
    * [[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/8/machinelearning8.pdf][第八章课件，基于实例的学习]]
    * [[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/9/machinelearning9.pdf][第九章课件，遗传算法]]
    * [[https://github.com/xingnix/learning/blob/master/machinelearning/beamer/13/machinelearning13.pdf][第十三章课件，强化学习]]
-    （补充：[[https://github.com/xingnix/learning/blob/master/machinelearning/texmacs/reinforcement/qlearning/qlearning.pdf ][强化学习示例]  ）
+    （补充：[[https://github.com/xingnix/learning/blob/master/machinelearning/texmacs/reinforcement/qlearning/qlearning.pdf ][强化学习示例]]  ）
 #   * [[https://pan.baidu.com/s/1To0nmmypYt9l95ulkzOCVA][百度网盘资料]]
 
 *  同学作品展示
